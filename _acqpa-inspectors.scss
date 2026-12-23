@@ -114,6 +114,12 @@ table:not(.table-list__container) th.toggled .table-list__action--wrapper .table
   display: inline-block;
 }
 
+.table-list__line{
+  &.separator{
+  	color: rgba(contrastFW($primary,body(background)),0.5);
+  }
+}
+
 .headerFW a.headerFW--a-override{
 	@extend .ft-u;
 	@extend .ft-blue;
